@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dress-Up Studio</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            background: #f3e9f7;
+            font-family: sans-serif;
+        }
+
+        #character {
+            position: relative;
+            width: min(90vw, 350px);
+            border: 5px dotted orchid;
+            border-radius: 15px;
+        }
+
+        #character img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+        }
+
+        #character img:first-child {
+            position: relative;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="character"></div>
+
+    <script>
+        // Return a random item from a list.
+        function pick(list) {
+            return list[Math.floor(Math.random() * list.length)];
+        }
+
+        // Return the numbers 1 to n as a list, e.g. range(3) gives [1, 2, 3].
+        function range(n) {
+            return Array.from({ length: n }, function (_, i) { return i + 1; });
+        }
+
+        const layers = [
+            "body" + pick(range(5)),
+            "shoes" + pick(range(5)),
+            "bottom" + pick(range(5)),
+            "top" + pick(range(5)),
+            "eyes" + pick(range(5)),
+            "eyebrow" + pick(range(5)),
+            "eyelashes" + pick(range(5)),
+            "mouth" + pick(range(4)),
+            "hairA_" + pick(range(5)),
+        ];
+
+        const container = document.getElementById("character");
+
+        for (const name of layers) {
+            const img = document.createElement("img");
+            img.src = "images/basics_" + name + ".png";
+            img.alt = name;
+            container.appendChild(img);
+        }
+    </script>
+</body>
+</html>

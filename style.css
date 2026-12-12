@@ -1,0 +1,188 @@
+/* ============================================================
+   Colour scheme
+   To change the look of a tutorial, change only the values in
+   this block. Colour names in the comments are just examples.
+   ============================================================ */
+:root {
+    --page-bg: #f3e9f7; /* page background (light purple) */
+    --text: #333; /* main text (dark grey) */
+    --text-soft: #666; /* less important text, like the footer (grey) */
+
+    --accent: #7b2d8e; /* titles, links and the demo frame (purple) */
+    --accent-soft: #efe3f4; /* background of short code in a sentence (light purple) */
+
+    --card-bg: white; /* background of each step card */
+    --card-shadow: rgba(0, 0, 0, 0.1); /* shadow around each card */
+
+    --code-bg: #2d2a32; /* background of code blocks (dark) */
+    --code-text: #f8f8f2; /* text of code blocks (light) */
+
+    --add-bg: rgba(58, 166, 85, 0.35); /* code to add, background (green) */
+    --add-mark: #8ee59f; /* the "+" symbol before code to add (light green) */
+    --del-bg: rgba(220, 60, 60, 0.35); /* code to delete, background (red) */
+    --del-mark: #ff9a9a; /* the "-" symbol before code to delete (light red) */
+
+    --try-bg: #e6f7e9; /* "Try it" box background (light green) */
+    --try-bar: #3aa655; /* "Try it" bar on the left (green) */
+
+    --info-bg: #fff6d6; /* optional information box background (light yellow) */
+    --info-bar: #e0b000; /* optional information bar on the left (yellow) */
+}
+
+/* Page background and text */
+body {
+    margin: 0; /* no default margin */
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: sans-serif; /* simple font */
+    line-height: 1.6; /* space between lines of text */
+}
+
+/* Main column, centered on the page */
+main {
+    max-width: 760px; /* not too wide to read comfortably */
+    margin: 0 auto; /* center the column */
+    padding: 1rem 1.5rem 4rem; /* space inside the column */
+}
+
+/* Titles */
+h1 {
+    color: var(--accent);
+    text-align: center; /* centered */
+}
+
+/* One box per step */
+section {
+    background: var(--card-bg);
+    border-radius: 12px; /* rounded corners */
+    padding: 0.5rem 1.5rem 1rem; /* space inside the card */
+    margin: 1.5rem 0; /* space between cards */
+    box-shadow: 0 2px 6px var(--card-shadow); /* soft shadow */
+}
+
+h2 {
+    color: var(--accent);
+}
+
+/* Code blocks */
+pre {
+    background: var(--code-bg);
+    color: var(--code-text);
+    padding: 1rem; /* space around the code */
+    border-radius: 8px; /* rounded corners */
+    overflow-x: auto; /* scroll sideways if the code is too wide */
+}
+
+/* Short code inside a sentence */
+code {
+    background: var(--accent-soft);
+    padding: 0 0.3rem; /* a little space left and right */
+    border-radius: 4px; /* rounded corners */
+}
+
+/* Code inside a dark block keeps the dark style */
+pre code {
+    background: none; /* no extra background */
+    padding: 0; /* no extra space */
+}
+
+/* Code changes: lines to add, lines to delete, and lines that are already there */
+pre .add,
+pre .del,
+pre .ctx {
+    display: inline-block; /* so the color covers the whole line */
+    min-width: 100%; /* as wide as the code block */
+}
+
+pre .add {
+    background: var(--add-bg); /* green line */
+}
+
+pre .del {
+    background: var(--del-bg); /* red line */
+}
+
+pre .ctx {
+    opacity: 0.5; /* dimmed line */
+}
+
+/* A symbol in front of each line. It is not copied if you select the code. */
+pre .add::before {
+    content: "+ ";
+    color: var(--add-mark);
+}
+
+pre .del::before {
+    content: "- ";
+    color: var(--del-mark);
+}
+
+pre .ctx::before {
+    content: "  "; /* two spaces, so the code stays aligned */
+}
+
+/* "Check your work" box at the end of a step: links to see and download that step */
+.check {
+    background: var(--accent-soft);
+    border-left: 5px solid var(--accent);
+    padding: 0.5rem 1rem; /* space inside */
+    border-radius: 4px; /* rounded corners */
+    margin: 1rem 0; /* space above and below */
+}
+
+.check ul {
+    margin: 0.3rem 0; /* less space around the list */
+}
+
+.check code {
+    background: white; /* the box is already tinted, so make short code stand out */
+}
+
+.check a {
+    color: var(--accent);
+}
+
+/* "Try it" boxes */
+.try {
+    background: var(--try-bg);
+    border-left: 5px solid var(--try-bar);
+    padding: 0.5rem 1rem; /* space inside */
+    border-radius: 4px; /* rounded corners */
+}
+
+/* Optional information boxes */
+details {
+    background: var(--info-bg);
+    border-left: 5px solid var(--info-bar);
+    padding: 0.5rem 1rem; /* space inside */
+    border-radius: 4px; /* rounded corners */
+    margin: 1rem 0; /* space above and below */
+}
+
+summary {
+    cursor: pointer; /* show a hand when hovering */
+    font-weight: bold; /* bold text */
+}
+
+/* Copyright and license line at the end of the page */
+footer {
+    text-align: center; /* centered under the last card */
+    font-size: 0.85rem; /* smaller than the main text */
+    color: var(--text-soft);
+    padding: 0 1.5rem 2rem; /* space around, and below the text */
+}
+
+footer a {
+    color: var(--accent);
+}
+
+/* Live example shown in "Step 0": the finished page in a frame */
+.demo {
+    display: block; /* so it can be centered with auto margins */
+    width: 100%; /* as wide as the card... */
+    max-width: 420px; /* ...but not wider than 420px */
+    height: 650px; /* tall enough for the character and the button */
+    margin: 1rem auto; /* centered, with space above and below */
+    border: 2px solid var(--accent);
+    border-radius: 8px; /* rounded corners */
+}

@@ -4,109 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Tutorial: Make a Random Dress-Up Character</title>
-    <style>
-        /* Page background and text */
-        body {
-            margin: 0; /* no default margin */
-            background: #f3e9f7; /* light purple */
-            color: #333; /* dark grey text */
-            font-family: sans-serif; /* simple font */
-            line-height: 1.6; /* space between lines of text */
-        }
-
-        /* Main column, centered on the page */
-        main {
-            max-width: 760px; /* not too wide to read comfortably */
-            margin: 0 auto; /* center the column */
-            padding: 1rem 1.5rem 4rem; /* space inside the column */
-        }
-
-        /* Titles */
-        h1 {
-            color: #7b2d8e; /* purple title */
-            text-align: center; /* centered */
-        }
-
-        /* One box per step */
-        section {
-            background: white; /* white card */
-            border-radius: 12px; /* rounded corners */
-            padding: 0.5rem 1.5rem 1rem; /* space inside the card */
-            margin: 1.5rem 0; /* space between cards */
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* soft shadow */
-        }
-
-        h2 {
-            color: #7b2d8e; /* purple step titles */
-        }
-
-        /* Code blocks */
-        pre {
-            background: #2d2a32; /* dark background */
-            color: #f8f8f2; /* light text */
-            padding: 1rem; /* space around the code */
-            border-radius: 8px; /* rounded corners */
-            overflow-x: auto; /* scroll sideways if the code is too wide */
-        }
-
-        /* Short code inside a sentence */
-        code {
-            background: #efe3f4; /* light purple background */
-            padding: 0 0.3rem; /* a little space left and right */
-            border-radius: 4px; /* rounded corners */
-        }
-
-        /* Code inside a dark block keeps the dark style */
-        pre code {
-            background: none; /* no extra background */
-            padding: 0; /* no extra space */
-        }
-
-        /* "Try it" boxes */
-        .try {
-            background: #e6f7e9; /* light green */
-            border-left: 5px solid #3aa655; /* green bar on the left */
-            padding: 0.5rem 1rem; /* space inside */
-            border-radius: 4px; /* rounded corners */
-        }
-
-        /* Optional information boxes */
-        details {
-            background: #fff6d6; /* light yellow */
-            border-left: 5px solid #e0b000; /* yellow bar on the left */
-            padding: 0.5rem 1rem; /* space inside */
-            border-radius: 4px; /* rounded corners */
-            margin: 1rem 0; /* space above and below */
-        }
-
-        summary {
-            cursor: pointer; /* show a hand when hovering */
-            font-weight: bold; /* bold text */
-        }
-
-        /* Copyright and license line at the end of the page */
-        footer {
-            text-align: center; /* centered under the last card */
-            font-size: 0.85rem; /* smaller than the main text */
-            color: #666; /* softer grey so it does not stand out */
-            padding: 0 1.5rem 2rem; /* space around, and below the text */
-        }
-
-        footer a {
-            color: #7b2d8e; /* purple link, same as the titles */
-        }
-
-        /* Live example shown in "Step 0": the finished page in a frame */
-        .demo {
-            display: block; /* so it can be centered with auto margins */
-            width: 100%; /* as wide as the card... */
-            max-width: 420px; /* ...but not wider than 420px */
-            height: 650px; /* tall enough for the character and the button */
-            margin: 1rem auto; /* centered, with space above and below */
-            border: 2px solid #7b2d8e; /* purple frame */
-            border-radius: 8px; /* rounded corners */
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
@@ -125,6 +23,46 @@
         (click on them!) are optional extra information.
     </p>
 
+    <p>
+        Dark boxes show code. When you have to change code you already wrote, the
+        lines have colors and a symbol to help you:
+    </p>
+<pre><code><span class="ctx">this line is already there: leave it</span>
+<span class="add">add this line</span>
+<span class="del">delete this line</span></code></pre>
+    <p>
+        The dimmed lines are only there to show you <em>where</em> to type.
+        The <code>+</code> and <code>-</code> symbols are only there to help you:
+        <strong>do not type them</strong>!
+    </p>
+
+    <details>
+        <summary>Lost? How to start again from a working step</summary>
+        <p>
+            At the end of each step, from Step 2 on, there is a "Check your work" box.
+            It has a link to see how your page should look at that point, and a link
+            to download the code, so you can start again from there:
+        </p>
+        <ol>
+            <li>
+                Use the download link at the end of the <strong>previous</strong> step.
+                For example, to start Step 6 again, use the link at the end of Step 5.
+            </li>
+            <li>
+                Find the downloaded file (usually in your <code>Downloads</code> folder)
+                and move it into your <code>dress-up</code> folder, next to
+                <code>images</code>. Say yes if the computer asks to replace your old
+                <code>index.html</code>.
+            </li>
+            <li>Open <code>index.html</code> in your browser, and in your editor, and carry on!</li>
+        </ol>
+        <p>
+            You can also look at the code of a step page without downloading it: press
+            <strong>Ctrl+U</strong> (on a Mac: <strong>Cmd+Option+U</strong>) or
+            right-click the page and choose "View page source".
+        </p>
+    </details>
+
     <!-- ============================================================ -->
     <section>
         <h2>Step 0: What you will make</h2>
@@ -132,7 +70,7 @@
             You will make a web page that shows a dress-up character, like this one:
         </p>
 
-        <iframe class="demo" src="final-page.html" title="The finished dress-up page"></iframe>
+        <iframe class="demo" src="11_index.html" title="The finished dress-up page"></iframe>
 
         <p>Click the "New character" button to try it!</p>
 
@@ -172,11 +110,10 @@
                 <ol>
                     <li>Create an empty folder called <code>dress-up</code>.</li>
                     <li>
-                        <a href="5-BASICS.zip" download>Download the images (5-BASICS.zip)</a>
+                        <a href="images.zip" download>Download the images (images.zip)</a>
                         and unzip it into the <code>dress-up</code> folder. This creates a
-                        folder called <code>5-BASICS</code>.
+                        folder called <code>images</code> with all the pictures inside.
                     </li>
-                    <li>Rename the <code>5-BASICS</code> folder to <code>images</code>.</li>
                 </ol>
             </li>
         </ul>
@@ -244,24 +181,20 @@
                 <li><code>&lt;head&gt;</code> holds information about the page, such as its title.</li>
                 <li><code>&lt;body&gt;</code> holds what you actually see on the page.</li>
             </ul>
-        </details>
-
-        <details>
-            <summary>What is the <code>charset</code> line?</summary>
             <p>
-                Without this line, some characters like emojis could show up as strange symbols.
+                The <code>charset</code> line makes special characters like emojis show up correctly.
+            </p>
+            <p>
+                The <code>viewport</code> line makes the page scale correctly on a phone or a tablet, as well as on a computer.
             </p>
         </details>
 
-        <details>
-            <summary>What is the <code>viewport</code> line?</summary>
-            <p>
-                Phones pretend to have a big screen and then shrink the page to fit,
-                which makes everything tiny. The line
-                <code>&lt;meta name="viewport" ...&gt;</code> tells the browser to use
-                the real width of the device instead. Your page then looks right on a
-                phone or a tablet, as well as on a computer.
-            </p>
+        <details class="check">
+            <summary>Check your work (end of Step 2)</summary>
+            <ul>
+                <li><a href="02_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="02_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
         </details>
     </section>
 
@@ -272,9 +205,13 @@
             Replace the <code>&lt;h1&gt;Hello!&lt;/h1&gt;</code> line with a picture
             of a body:
         </p>
-<pre><code>&lt;body&gt;
-    &lt;img src="images/basics_body1.png" alt="body"&gt;
-&lt;/body&gt;</code></pre>
+<pre><code><span class="ctx">    &lt;title&gt;Dress-Up Studio&lt;/title&gt;</span>
+<span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span>
+<span class="del">    &lt;h1&gt;Hello!&lt;/h1&gt;</span>
+<span class="add">    &lt;img src="images/basics_body1.png" alt="body"&gt;</span>
+<span class="ctx">&lt;/body&gt;</span>
+<span class="ctx">&lt;/html&gt;</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Save and refresh. Then change
@@ -292,6 +229,14 @@
                 shown.
             </p>
         </details>
+
+        <details class="check">
+            <summary>Check your work (end of Step 3)</summary>
+            <ul>
+                <li><a href="03_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="03_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -300,14 +245,18 @@
         <p>
             Let's add shoes. We put the pictures inside a <code>&lt;div&gt;</code>,
             which is a box that groups things together. Give the box an
-            <code>id</code> so we can talk about it later:
+            <code>id</code> so we can talk about it later. Put the body picture
+            inside the box (press <strong>Tab</strong> to indent it) and add the shoes:
         </p>
-<pre><code>&lt;body&gt;
-    &lt;div id="character"&gt;
-        &lt;img src="images/basics_body1.png" alt="body"&gt;
-        &lt;img src="images/basics_shoes1.png" alt="shoes"&gt;
-    &lt;/div&gt;
-&lt;/body&gt;</code></pre>
+<pre><code><span class="ctx">    &lt;title&gt;Dress-Up Studio&lt;/title&gt;</span>
+<span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span>
+<span class="add">    &lt;div id="character"&gt;</span>
+<span class="ctx">        &lt;img src="images/basics_body1.png" alt="body"&gt;</span>
+<span class="add">        &lt;img src="images/basics_shoes1.png" alt="shoes"&gt;</span>
+<span class="add">    &lt;/div&gt;</span>
+<span class="ctx">&lt;/body&gt;</span>
+<span class="ctx">&lt;/html&gt;</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Save and refresh. The shoes appear
@@ -315,6 +264,14 @@
             after the other, like words in a sentence. We want them stacked on top of
             each other instead. We will fix this with CSS in the next step.
         </div>
+
+        <details class="check">
+            <summary>Check your work (end of Step 4)</summary>
+            <ul>
+                <li><a href="04_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="04_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -325,21 +282,27 @@
             block inside the <code>&lt;head&gt;</code>, just after the
             <code>&lt;title&gt;</code> line:
         </p>
-<pre><code>&lt;style&gt;
-    #character {
-        position: relative;
-        width: 350px;
-        border: 5px dotted orchid;
-        border-radius: 15px;
-    }
-
-    #character img {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-    }
-&lt;/style&gt;</code></pre>
+<pre><code><span class="ctx">    &lt;meta charset="UTF-8"&gt;</span>
+<span class="ctx">    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</span>
+<span class="ctx">    &lt;title&gt;Dress-Up Studio&lt;/title&gt;</span>
+<span class="add">    &lt;style&gt;</span>
+<span class="add">        #character {</span>
+<span class="add">            position: relative;</span>
+<span class="add">            width: 350px;</span>
+<span class="add">            border: 5px dotted orchid;</span>
+<span class="add">            border-radius: 15px;</span>
+<span class="add">        }</span>
+<span class="add"></span>
+<span class="add">        #character img {</span>
+<span class="add">            position: absolute;</span>
+<span class="add">            top: 0;</span>
+<span class="add">            left: 0;</span>
+<span class="add">            width: 100%;</span>
+<span class="add">        }</span>
+<span class="add">    &lt;/style&gt;</span>
+<span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span>
+<span class="ctx">    &lt;div id="character"&gt;</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Save and refresh. The shoes are now on the feet.
@@ -350,10 +313,17 @@
             The first picture (the body) will decide the height of the box. Add this
             rule after the two others, inside <code>&lt;style&gt;</code>:
         </p>
-<pre><code>  #character img:first-child {
-        position: relative;
-        display: block;
-    }</code></pre>
+<pre><code><span class="ctx">            left: 0;</span>
+<span class="ctx">            width: 100%;</span>
+<span class="ctx">        }</span>
+<span class="add"></span>
+<span class="add">        #character img:first-child {</span>
+<span class="add">            position: relative;</span>
+<span class="add">            display: block;</span>
+<span class="add">        }</span>
+<span class="ctx">    &lt;/style&gt;</span>
+<span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span></code></pre>
 
         <details>
             <summary>How does this work?</summary>
@@ -380,27 +350,46 @@
             <code>basics_mouth1.png</code> and <code>basics_hairA_1.png</code>.
             The order matters: the last one is on top.
         </div>
+
+        <details class="check">
+            <summary>Check your work (end of Step 5)</summary>
+            <ul>
+                <li><a href="05_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="05_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
     <section>
         <h2>Step 6: Make the page look nicer</h2>
-        <p>Add these rules inside <code>&lt;style&gt;</code> too:</p>
-<pre><code>body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    background: #f3e9f7;
-    font-family: sans-serif;
-}</code></pre>
         <p>
-            Also change the width rule of <code>#character</code> to
-            <code>width: min(90vw, 350px);</code>.
+            Add a rule for <code>body</code> at the start of the
+            <code>&lt;style&gt;</code> block, and change the <code>width</code> of
+            <code>#character</code>:
         </p>
+<pre><code><span class="ctx">    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</span>
+<span class="ctx">    &lt;title&gt;Dress-Up Studio&lt;/title&gt;</span>
+<span class="ctx">    &lt;style&gt;</span>
+<span class="add">        body {</span>
+<span class="add">            margin: 0;</span>
+<span class="add">            min-height: 100vh;</span>
+<span class="add">            display: flex;</span>
+<span class="add">            flex-direction: column;</span>
+<span class="add">            align-items: center;</span>
+<span class="add">            justify-content: center;</span>
+<span class="add">            gap: 1rem;</span>
+<span class="add">            background: #f3e9f7;</span>
+<span class="add">            font-family: sans-serif;</span>
+<span class="add">        }</span>
+<span class="add"></span>
+<span class="ctx">        #character {</span>
+<span class="ctx">            position: relative;</span>
+<span class="del">            width: 350px;</span>
+<span class="add">            width: min(90vw, 350px);</span>
+<span class="ctx">            border: 5px dotted orchid;</span>
+<span class="ctx">            border-radius: 15px;</span>
+<span class="ctx">        }</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Change the color <code>#f3e9f7</code> to
@@ -421,6 +410,14 @@
                 <li><code>min(90vw, 350px)</code> means "90% of the window width, but never more than 350 pixels".</li>
             </ul>
         </details>
+
+        <details class="check">
+            <summary>Check your work (end of Step 6)</summary>
+            <ul>
+                <li><a href="06_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="06_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -428,27 +425,41 @@
         <h2>Step 7: Let JavaScript add the pictures</h2>
         <p>
             We want the computer to choose the pictures, so we will stop writing
-            them by hand. Delete all the <code>&lt;img&gt;</code> lines inside the
-            box, so it is empty:
+            them by hand. Delete the box and its <code>&lt;img&gt;</code> lines, and put
+            an empty box in their place:
         </p>
-<pre><code>&lt;div id="character"&gt;&lt;/div&gt;</code></pre>
+<pre><code><span class="ctx">    &lt;/style&gt;</span>
+<span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span>
+<span class="del">    &lt;div id="character"&gt;</span>
+<span class="del">        &lt;img src="images/basics_body1.png" alt="body"&gt;</span>
+<span class="del">        &lt;img src="images/basics_shoes1.png" alt="shoes"&gt;</span>
+<span class="del">    &lt;/div&gt;</span>
+<span class="add">    &lt;div id="character"&gt;&lt;/div&gt;</span>
+<span class="ctx">&lt;/body&gt;</span></code></pre>
         <p>
             Now add a <code>&lt;script&gt;</code> just before
             <code>&lt;/body&gt;</code>. JavaScript is the language that makes pages
             do things.
         </p>
-<pre><code>&lt;script&gt;
-    const layers = ["body1", "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];
-
-    const container = document.getElementById("character");
-
-    for (const name of layers) {
-        const img = document.createElement("img");
-        img.src = "images/basics_" + name + ".png";
-        img.alt = name;
-        container.appendChild(img);
-    }
-&lt;/script&gt;</code></pre>
+<pre><code><span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span>
+<span class="ctx">    &lt;div id="character"&gt;&lt;/div&gt;</span>
+<span class="add"></span>
+<span class="add">    &lt;script&gt;</span>
+<span class="add">        const layers = ["body1", "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</span>
+<span class="add"></span>
+<span class="add">        const container = document.getElementById("character");</span>
+<span class="add"></span>
+<span class="add">        for (const name of layers) {</span>
+<span class="add">            const img = document.createElement("img");</span>
+<span class="add">            img.src = "images/basics_" + name + ".png";</span>
+<span class="add">            img.alt = name;</span>
+<span class="add">            container.appendChild(img);</span>
+<span class="add">        }</span>
+<span class="add">    &lt;/script&gt;</span>
+<span class="ctx">&lt;/body&gt;</span>
+<span class="ctx">&lt;/html&gt;</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Save and refresh. You should see the same
@@ -465,6 +476,14 @@
                 <li>Inside, we create a new picture, tell it which file to use, and put it in the box.</li>
             </ul>
         </details>
+
+        <details class="check">
+            <summary>Check your work (end of Step 7)</summary>
+            <ul>
+                <li><a href="07_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="07_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -475,13 +494,33 @@
             again and again. This one picks a random item from a list. Put it at the
             start of your script:
         </p>
-<pre><code>// Return a random item from a list.
-function pick(list) {
-    return list[Math.floor(Math.random() * list.length)];
-}</code></pre>
+<pre><code><span class="ctx">&lt;body&gt;</span>
+<span class="ctx">    &lt;div id="character"&gt;&lt;/div&gt;</span>
 
-        <p>Now try it. Change the first line of the <code>layers</code> list like this:</p>
-<pre><code>const layers = [pick(["body1", "body2", "body3"]), "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</code></pre>
+<span class="ctx">    &lt;script&gt;</span>
+<span class="add">        // Return a random item from a list.</span>
+<span class="add">        function pick(list) {</span>
+<span class="add">            return list[Math.floor(Math.random() * list.length)];</span>
+<span class="add">        }</span>
+<span class="add"></span>
+<span class="ctx">        const layers = ["body1", "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</span>
+
+<span class="ctx">        const container = document.getElementById("character");</span>
+
+<span class="ctx">        for (const name of layers) {</span></code></pre>
+
+        <p>Now try it. Change the <code>layers</code> line like this:</p>
+<pre><code><span class="ctx">        function pick(list) {</span>
+<span class="ctx">            return list[Math.floor(Math.random() * list.length)];</span>
+<span class="ctx">        }</span>
+
+<span class="del">        const layers = ["body1", "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</span>
+<span class="add">        const layers = [pick(["body1", "body2", "body3"]), "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</span>
+
+<span class="ctx">        const container = document.getElementById("character");</span>
+
+<span class="ctx">        for (const name of layers) {</span>
+<span class="ctx">            const img = document.createElement("img");</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Press <strong>F5</strong> several times. The
@@ -497,6 +536,14 @@ function pick(list) {
                 <li><code>list[1]</code> is the second item of the list. Lists start counting at 0!</li>
             </ul>
         </details>
+
+        <details class="check">
+            <summary>Check your work (end of Step 8)</summary>
+            <ul>
+                <li><a href="08_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="08_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -507,23 +554,44 @@ function pick(list) {
             have 5 versions, numbered 1 to 5. Let's write a function that makes the
             list <code>[1, 2, 3, 4, 5]</code> for us:
         </p>
-<pre><code>// Return the numbers 1 to n as a list, e.g. range(3) gives [1, 2, 3].
-function range(n) {
-    return Array.from({ length: n }, function (_, i) { return i + 1; });
-}</code></pre>
+<pre><code><span class="ctx">        // Return a random item from a list.</span>
+<span class="ctx">        function pick(list) {</span>
+<span class="ctx">            return list[Math.floor(Math.random() * list.length)];</span>
+<span class="ctx">        }</span>
+<span class="add"></span>
+<span class="add">        // Return the numbers 1 to n as a list, e.g. range(3) gives [1, 2, 3].</span>
+<span class="add">        function range(n) {</span>
+<span class="add">            return Array.from({ length: n }, function (_, i) { return i + 1; });</span>
+<span class="add">        }</span>
+
+<span class="ctx">        const layers = [pick(["body1", "body2", "body3"]), "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</span>
+
+<span class="ctx">        const container = document.getElementById("character");</span>
+
+<span class="ctx">        for (const name of layers) {</span></code></pre>
 
         <p>Now we can pick a random number from 1 to 5, and stick it after the name:</p>
-<pre><code>const layers = [
-    "body" + pick(range(5)),
-    "shoes" + pick(range(5)),
-    "bottom" + pick(range(5)),
-    "top" + pick(range(5)),
-    "eyes" + pick(range(5)),
-    "eyebrow" + pick(range(5)),
-    "eyelashes" + pick(range(5)),
-    "mouth" + pick(range(4)),
-    "hairA_" + pick(range(5)),
-];</code></pre>
+<pre><code><span class="ctx">        function range(n) {</span>
+<span class="ctx">            return Array.from({ length: n }, function (_, i) { return i + 1; });</span>
+<span class="ctx">        }</span>
+
+<span class="del">        const layers = [pick(["body1", "body2", "body3"]), "shoes1", "bottom1", "top1", "eyes1", "mouth1", "hairA_1"];</span>
+<span class="add">        const layers = [</span>
+<span class="add">            "body" + pick(range(5)),</span>
+<span class="add">            "shoes" + pick(range(5)),</span>
+<span class="add">            "bottom" + pick(range(5)),</span>
+<span class="add">            "top" + pick(range(5)),</span>
+<span class="add">            "eyes" + pick(range(5)),</span>
+<span class="add">            "eyebrow" + pick(range(5)),</span>
+<span class="add">            "eyelashes" + pick(range(5)),</span>
+<span class="add">            "mouth" + pick(range(4)),</span>
+<span class="add">            "hairA_" + pick(range(5)),</span>
+<span class="add">        ];</span>
+
+<span class="ctx">        const container = document.getElementById("character");</span>
+
+<span class="ctx">        for (const name of layers) {</span>
+<span class="ctx">            const img = document.createElement("img");</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Refresh a few times. You now get a different
@@ -540,6 +608,14 @@ function range(n) {
                 get 1, 2, 3... up to n. You can just use it without understanding every detail.
             </p>
         </details>
+
+        <details class="check">
+            <summary>Check your work (end of Step 9)</summary>
+            <ul>
+                <li><a href="09_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="09_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -552,22 +628,37 @@ function range(n) {
             Let's choose the kind at random too. Put this just above
             <code>const layers</code>:
         </p>
-<pre><code>const bottoms = ["bottom", "bottomB_", "bottomC_"];
-const tops = ["top", "topB_", "topC_"];
-const hairs = ["hairA_", "hairB_", "hairC_", "hairD_", "hairE_"];</code></pre>
+<pre><code><span class="ctx">        function range(n) {</span>
+<span class="ctx">            return Array.from({ length: n }, function (_, i) { return i + 1; });</span>
+<span class="ctx">        }</span>
+<span class="add"></span>
+<span class="add">        const bottoms = ["bottom", "bottomB_", "bottomC_"];</span>
+<span class="add">        const tops = ["top", "topB_", "topC_"];</span>
+<span class="add">        const hairs = ["hairA_", "hairB_", "hairC_", "hairD_", "hairE_"];</span>
+<span class="add"></span>
+<span class="ctx">        const layers = [</span>
+<span class="ctx">            "body" + pick(range(5)),</span>
+<span class="ctx">            "shoes" + pick(range(5)),</span></code></pre>
 
-        <p>Then update the <code>layers</code> list, with the bottom added too:</p>
-<pre><code>const layers = [
-    "body" + pick(range(5)),
-    "shoes" + pick(range(5)),
-    pick(bottoms) + pick(range(5)),
-    pick(tops) + pick(range(5)),
-    "eyes" + pick(range(5)),
-    "eyebrow" + pick(range(5)),
-    "eyelashes" + pick(range(5)),
-    "mouth" + pick(range(4)),
-    pick(hairs) + pick(range(4)),
-];</code></pre>
+        <p>Then change the lines of the <code>layers</code> list that use them:</p>
+<pre><code><span class="ctx">        const layers = [</span>
+<span class="ctx">            "body" + pick(range(5)),</span>
+<span class="ctx">            "shoes" + pick(range(5)),</span>
+<span class="del">            "bottom" + pick(range(5)),</span>
+<span class="del">            "top" + pick(range(5)),</span>
+<span class="add">            pick(bottoms) + pick(range(5)),</span>
+<span class="add">            pick(tops) + pick(range(5)),</span>
+<span class="ctx">            "eyes" + pick(range(5)),</span>
+<span class="ctx">            "eyebrow" + pick(range(5)),</span>
+<span class="ctx">            "eyelashes" + pick(range(5)),</span>
+<span class="ctx">            "mouth" + pick(range(4)),</span>
+<span class="del">            "hairA_" + pick(range(5)),</span>
+<span class="add">            pick(hairs) + pick(range(4)),</span>
+<span class="ctx">        ];</span>
+
+<span class="ctx">        const container = document.getElementById("character");</span>
+
+<span class="ctx">        for (const name of layers) {</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Refresh many times. Do you see different
@@ -584,19 +675,41 @@ const hairs = ["hairA_", "hairB_", "hairC_", "hairD_", "hairE_"];</code></pre>
                 <code>["hairA_", 5]</code>.)
             </p>
         </details>
+
+        <details class="check">
+            <summary>Check your work (end of Step 10)</summary>
+            <ul>
+                <li><a href="10_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="10_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
     <section>
         <h2>Step 11: A button for a new character</h2>
         <p>Add a button under the box in the HTML:</p>
-<pre><code>&lt;div id="character"&gt;&lt;/div&gt;
-&lt;button onclick="location.reload()"&gt;New character&lt;/button&gt;</code></pre>
+<pre><code><span class="ctx">&lt;/head&gt;</span>
+<span class="ctx">&lt;body&gt;</span>
+<span class="ctx">    &lt;div id="character"&gt;&lt;/div&gt;</span>
+<span class="add">    &lt;button onclick="location.reload()"&gt;New character&lt;/button&gt;</span>
+<span class="add"></span>
+<span class="ctx">    &lt;script&gt;</span>
+<span class="ctx">        // Return a random item from a list.</span>
+<span class="ctx">        function pick(list) {</span></code></pre>
 
         <div class="try">
             <strong>Try it:</strong> Click the button. It refreshes the page, just
             like F5, so you get a new character.
         </div>
+
+        <details class="check">
+            <summary>Check your work (end of Step 11)</summary>
+            <ul>
+                <li><a href="11_index.html" target="_blank" rel="noopener">See how the page looks ↗</a></li>
+                <li><a href="11_index.html" download="index.html">Download <code>index.html</code></a></li>
+            </ul>
+        </details>
     </section>
 
     <!-- ============================================================ -->
@@ -607,91 +720,10 @@ const hairs = ["hairA_", "hairB_", "hairC_", "hairD_", "hairE_"];</code></pre>
             JavaScript.
         </p>
 
-        <details>
-            <summary>Stuck? See the complete page</summary>
-<pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="en"&gt;
-&lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
-    &lt;title&gt;Dress-Up Studio&lt;/title&gt;
-    &lt;style&gt;
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            background: #f3e9f7;
-            font-family: sans-serif;
-        }
-
-        #character {
-            position: relative;
-            width: min(90vw, 350px);
-            border: 5px dotted orchid;
-            border-radius: 15px;
-        }
-
-        #character img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-        }
-
-        #character img:first-child {
-            position: relative;
-            display: block;
-        }
-    &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;div id="character"&gt;&lt;/div&gt;
-    &lt;button onclick="location.reload()"&gt;New character&lt;/button&gt;
-
-    &lt;script&gt;
-        // Return a random item from a list.
-        function pick(list) {
-            return list[Math.floor(Math.random() * list.length)];
-        }
-
-        // Return the numbers 1 to n as a list, e.g. range(3) gives [1, 2, 3].
-        function range(n) {
-            return Array.from({ length: n }, function (_, i) { return i + 1; });
-        }
-
-        const bottoms = ["bottom", "bottomB_", "bottomC_"];
-        const tops = ["top", "topB_", "topC_"];
-        const hairs = ["hairA_", "hairB_", "hairC_", "hairD_", "hairE_"];
-
-        // From the back to the front.
-        const layers = [
-            "body" + pick(range(5)),
-            "shoes" + pick(range(5)),
-            pick(bottoms) + pick(range(5)),
-            pick(tops) + pick(range(5)),
-            "eyes" + pick(range(5)),
-            "eyebrow" + pick(range(5)),
-            "eyelashes" + pick(range(5)),
-            "mouth" + pick(range(4)),
-            pick(hairs) + pick(range(4)),
-        ];
-
-        const container = document.getElementById("character");
-
-        for (const name of layers) {
-            const img = document.createElement("img");
-            img.src = "images/basics_" + name + ".png";
-            img.alt = name;
-            container.appendChild(img);
-        }
-    &lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
-        </details>
+        <p>
+            Stuck? Open the "Check your work" box at the end of Step 11 to see and
+            download the complete page.
+        </p>
 
         <h3>Ideas to go further</h3>
         <ul>
@@ -705,11 +737,12 @@ const hairs = ["hairA_", "hairB_", "hairC_", "hairD_", "hairE_"];</code></pre>
     <!-- ============================================================ -->
     <section>
         <h2>To learn more</h2>
-        <p>The <strong>W3Schools</strong> website has free tutorials for the three languages you used:</p>
+        <p>The <strong>W3Schools</strong> website has free tutorials for the three languages you used, and a page about colors:</p>
         <ul>
             <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">HTML tutorial ↗</a></li>
             <li><a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">CSS tutorial ↗</a></li>
             <li><a href="https://www.w3schools.com/js/" target="_blank" rel="noopener">JavaScript tutorial ↗</a></li>
+            <li><a href="https://www.w3schools.com/colors/" target="_blank" rel="noopener">Colors (names and codes) ↗</a></li>
         </ul>
     </section>
 
